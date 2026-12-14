@@ -1,17 +1,18 @@
 ---
 name: "Voxiom: analisi del client"
-tagline: Dentro il JavaScript di un gioco nel browser
-description: Analisi tecnica di un gioco 3D che gira nel browser, fatta su richiesta dello sviluppatore. Ho letto i bundle JavaScript, trovato dove il client gestisce mira, rinculo e rendering, e indicato quali punti andavano corretti.
-highlight: Analisi richiesta dallo sviluppatore
+tagline: Un client JavaScript analizzato con lo sviluppatore
+description: Analisi di un client 3D nel browser fatta su richiesta dello sviluppatore, leggendo i bundle JavaScript e indicando dove il client gestisce mira, rinculo e rendering e quali punti correggere.
+highlight: Bundle webpack · 2 MB letti · segnalazione
 stack:
-  - JavaScript
-languages: [JavaScript]
+  linguaggi: [JavaScript]
 types: [tool, game, reverse-engineering, sicurezza]
 priority: 5
 status: finished
 start_date: 2021-04
 end_date: 2021-08
 ---
+
+L'analisi di un client 3D nel browser fatta con lo sviluppatore, per trovare e chiudere i punti modificabili.
 
 ## Contesto
 
@@ -43,7 +44,7 @@ Il menu è un file HTML separato, iniettato nella pagina, con pannello trascinab
 
 - **Modificare il bundle invece di intercettare a runtime**: più semplice e più leggibile, perché si lavora sul codice vero del gioco. Il costo è che ogni aggiornamento rompe tutto, visto che il nome del file contiene un hash.
 - **Menu separato dal codice del gioco**: le modifiche restano una serie di punti precisi, e l'interfaccia si può cambiare senza toccarle.
-- **Leggere prima, cambiare dopo**: ogni modifica è nata da una lettura del codice, non da tentativi. È il motivo per cui il progetto mi ha insegnato più di quanto sembri.
+- **Ogni modifica nasce da una lettura, non da un tentativo**: prima si capisce cosa fa la funzione, poi si cambia. È la differenza tra modificare il codice e indovinare, ed è il motivo per cui il progetto mi ha insegnato più di quanto sembri.
 
 ## Stato e limiti
 
