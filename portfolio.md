@@ -1,6 +1,6 @@
 ---
 name: "Voxiom: analisi del client"
-tagline: Un client JavaScript analizzato con lo sviluppatore
+tagline: Analisi di un client JavaScript su richiesta dello sviluppatore
 description: Analisi di un client 3D nel browser fatta su richiesta dello sviluppatore, leggendo i bundle JavaScript e indicando dove il client gestisce mira, rinculo e rendering e quali punti correggere.
 highlight: Bundle webpack · 2 MB letti · segnalazione
 stack:
